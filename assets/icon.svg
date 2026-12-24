@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B3258"/>
+      <stop offset="1" stop-color="#151930"/>
+    </linearGradient>
+  </defs>
+  <!-- One sound in the middle, shared by two sides. The bars also form an M. -->
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#ink)"/>
+  <g transform="translate(224 224) scale(24)" fill="none" stroke-width="2.6" stroke-linecap="round">
+    <path stroke="#FF7A66" d="M3.5 5v14M7.75 6.5v6"/>
+    <path stroke="#FFFFFF" d="M12 10.5v6"/>
+    <path stroke="#3FD6C1" d="M16.25 6.5v6M20.5 5v14"/>
+  </g>
+</svg>
