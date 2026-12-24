@@ -37,7 +37,7 @@ jobs:
       - run: swift test
 
   macos:
-    # macOS minutes cost more in a private repository, so drafts skip this job.
+    # macOS minutes cost more, so drafts skip this job.
     if: github.event_name == 'push' || !github.event.pull_request.draft
     runs-on: macos-latest
     timeout-minutes: 20

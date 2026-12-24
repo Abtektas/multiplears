@@ -16,7 +16,7 @@ You need a Mac with Apple silicon and macOS 14.4 or later.
 2. Close the warning. Go to System Settings > Privacy & Security, scroll down and choose **Open Anyway**. On macOS 14 you can also Control-click the app and choose **Open**.
 3. macOS asks for the system audio permission when you share for the first time.
 
-If you prefer to build it yourself, install Xcode and run:
+If you prefer to build it yourself, install Xcode, clone the repository with git and run:
 
 ```bash
 ./scripts/build-app.sh
@@ -27,7 +27,7 @@ open dist/Multiplears.app
 
 Connect two pairs of headphones over Bluetooth and wear at least one earbud of each. Turn the volume of both down in the menu. Then choose **Share audio**, or **Multiplears** in the macOS sound list. Choosing another output stops sharing.
 
-- **Who hears it:** every connected Bluetooth output takes part, also a Bluetooth speaker. With more than two you can untick some in the menu.
+- **Who hears it:** every Bluetooth output that is connected when you start takes part, also a Bluetooth speaker. One that connects later joins when you tick it. With more than two you can untick some in the menu.
 - **Volume:** each pair has its own slider. While Multiplears is selected, the volume keys change all pairs together.
 - **Disconnects:** if all headphones disconnect, other apps stay muted until a pair returns or you stop sharing. Nothing plays from the Mac's speakers by surprise.
 - **Microphone:** if a Bluetooth microphone is the system input, sharing switches to the Mac's built-in microphone and goes back when it stops. Headphones play with call quality while their microphone is in use.
@@ -54,7 +54,7 @@ A Core Audio process tap captures what other apps play and mutes their own outpu
 
 ## Privacy
 
-Captured audio stays in memory for a few seconds at most while it is passed to your headphones. It is never recorded, stored, or sent. The program has no network code and no telemetry.
+The app holds at most a few seconds of captured audio, only in memory and only while you share. It is never recorded, stored, or sent. The program has no network code and no telemetry.
 
 The app keeps your choice, volume and delay for each device in its preferences on this Mac, stored under the device's identifier. For Bluetooth devices that identifier contains the hardware address. `defaults delete com.abtektas.multiplears` removes them.
 
